@@ -1,0 +1,172 @@
+/* ===== RESETEO ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #2c1810 0%, #1a0f0a 100%);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.container {
+    text-align: center;
+    max-width: 900px;
+    width: 100%;
+}
+
+h1 {
+    color: #fff;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+    text-shadow: 0 0 12px rgba(255, 100, 100, 0.5);
+    letter-spacing: 4px;
+}
+
+/* ===== INPUT + BOTONES ===== */
+.input-container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.input-field {
+    flex: 1;
+    padding: 15px;
+    font-size: 1.1em;
+    border: 2px solid #ff6464;
+    border-radius: 8px;
+    background-color: #1a1a1a;
+    color: white;
+    text-transform: uppercase;
+}
+
+.input-field:focus {
+    outline: none;
+    box-shadow: 0 0 15px rgba(255, 100, 100, .6);
+}
+
+.send-button {
+    padding: 12px 25px;
+    background: #4caf50;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+.send-button:hover {
+    background: #45a049;
+}
+
+.clear-button {
+    padding: 12px 25px;
+    background: #ff6464;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    letter-spacing: 1px;
+}
+
+.clear-button:hover {
+    background: #ff3333;
+}
+
+/* ===== MURO DE LUCES ===== */
+.lights-wall {
+    background: linear-gradient(135deg, #3d2817 0%, #2a1a0f 100%);
+    border: 3px solid #5a4a3a;
+    border-radius: 10px;
+    padding: 35px 25px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.7);
+}
+
+.lights-row {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.light-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.bulb {
+    width: 35px;
+    height: 50px;
+    border-radius: 50% 50% 45% 45%;
+    opacity: .3;
+    transition: .2s;
+}
+
+/* ⭐ Colores personalizados por letra ⭐ */
+.bulb[data-letter="A"],
+.bulb[data-letter="B"],
+.bulb[data-letter="I"],
+.bulb[data-letter="J"] {
+    background: #64a8ff;
+}
+
+.bulb[data-letter="C"],
+.bulb[data-letter="D"],
+.bulb[data-letter="K"],
+.bulb[data-letter="L"] {
+    background: #ff6464;
+}
+
+.bulb[data-letter="E"],
+.bulb[data-letter="F"],
+.bulb[data-letter="M"],
+.bulb[data-letter="N"] {
+    background: #ffc832;
+}
+
+.bulb[data-letter="G"],
+.bulb[data-letter="H"],
+.bulb[data-letter="O"],
+.bulb[data-letter="P"] {
+    background: #64ff96;
+}
+
+.bulb[data-letter="Q"],
+.bulb[data-letter="R"],
+.bulb[data-letter="S"],
+.bulb[data-letter="T"] {
+    background: #c864ff;
+}
+
+.bulb[data-letter="U"],
+.bulb[data-letter="V"],
+.bulb[data-letter="W"],
+.bulb[data-letter="X"] {
+    background: #ff64c8;
+}
+
+.bulb[data-letter="Y"],
+.bulb[data-letter="Z"] {
+    background: #64ffff;
+}
+
+/* Letras */
+.letter {
+    color: white;
+    font-size: 1.3em;
+    text-shadow: 0 0 5px black;
+}
